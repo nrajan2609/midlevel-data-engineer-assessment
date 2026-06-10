@@ -1,0 +1,20 @@
+C005,Name with special chars !@#$%^&*(),,Unknown,2024/08/28,1825.0
+C014,Sarah Jones 13,,Unknown,2022-01-24,1745.0
+C023,John Smith 22,,,2022-10-04,1220.0
+C025,Name with special chars !@#$%^&*(),,East,2022-09-16T00:00:00Z,1734.0
+C032,Michael Lee 31,,,2022/01/14,432.0
+C035,Alice Brown 34,,North,2022-01-25,1655.0
+C042,Alice Brown 41,,North,2023-11-12,
+C043,Michael Lee 42,,East,2024-06-28,448.0
+C044,Sarah Jones 43,,West,2022-05-21T00:00:00Z,1348.0
+C050,John Smith 49,,,2022-02-23T00:00:00Z,1218.0
+C068,Alice Brown 67,,Unknown,2023-05-14,9315166.0
+C069,John Smith 68,,East,2023-11-20,708.0
+C072,Michael Lee 71,,South,2022-07-27,1242.0
+C076,Michael Lee 75,,East,2024/09/01,3555012.0
+C081,,,Unknown,2023-04-23,1982.0
+C089,Alice Brown 88,,Unknown,2023-05-12,1085.0
+C091,David Clark 90,,Unknown,2023-10-30,6135203.0
+C097,Michael Lee 96,,Unknown,2024-10-13,1972.0
+C025,Name with special chars !@#$%^&*(),,East,2022-09-16T00:00:00Z,1734.0
+C042,Alice Brown 41,,North,2023-11-12,
