@@ -2,7 +2,7 @@
 This project implements a complete data engineering solution that processes sales and customer data.  
 It covers:
 - Python ETL pipeline (JSON to relational DB)
-- SQL schema + queries
+- SQL schema and queries
 - SSIS pipeline (customer_data.json to SQL table)
 - Power BI dashboard (sales + customers)
 
@@ -10,7 +10,7 @@ It covers:
 - Extracted JSON using Python (pandas).
 - Cleaned invalid dates, negative quantities, nulls.
 - Implemented incremental load logic (only new transactions).
-- Loaded into DuckDB/Postgres.
+- Loaded into DuckDB.
 
 ## Database Schema
 - Customers(customer_id PK, name, email, region, join_date, loyalty_points)
@@ -21,7 +21,7 @@ It covers:
 - Source: customer_data.json
 - Derived Column: normalize dates, validate emails
 - Conditional Split: route invalid rows to ErrorLog
-- Destinations: SQL Customers table + ErrorLog
+- Destinations: SQL Customers table and ErrorLog
 - Parameters: SourcePath, DestConnection
 
 ## Power BI Dashboard
